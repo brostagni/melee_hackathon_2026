@@ -1,5 +1,5 @@
-# Les BobCoin — Gérer son budget sur 24h
-> Fiche 01 · Hackathon IA for Impact 2026
+# Les BobCoin — Gérer son budget sur 12h
+> Fiche 01 · La Mêlée Numérique
 
 📚 **Doc officielle** : [BobCoins — IBM Bob](https://bob.ibm.com/docs/ide/account/bobcoins)
 
@@ -106,18 +106,18 @@ En pratique, l'objectif est : **choisir le mode adapté, fournir le contexte per
 
 ---
 
-## Budget indicatif sur les 24h
+## Budget indicatif sur 12h
 
 *Si chaque membre dispose de 50 coins — **à vérifier sur votre compte hackathon**. Les enveloppes individuelles ne sont pas nécessairement transférables entre membres.*
 
 | Étape | Timing | Coins/personne | Mode principal | Ce qu'on fait avec Bob |
 |---|---|---|---|---|
-| **0 — Pré-hackathon** | Avant Ven 17h | 2–3 | Ask | Lire les défis, préparer les questions |
-| **1 — Cadrage** | Ven 17h–22h | 5–8 | Ask → Plan | Analyser le défi, définir le MVP, choisir l'archi |
-| **2 — Setup** | Ven 22h–Sam 2h | 8–10 | Plan → Agent | Générer la structure du projet, config de base |
-| **3 — Production** | Sam 2h–7h | 10–12 | Agent | Composants, pipeline IA, corrections de bugs |
-| **4 — Finalisation** | Sam 7h–13h | 8–10 | Agent | Mock data, intégration, README |
-| **5 — Pitch** | Sam 13h–17h | 5–7 | Ask → Agent | Plan slides, script pitch, réponses jury |
+| **0 — Préparation** | En amont ou 30 premières min | 2–3 | Ask | Lire le sujet, préparer les questions |
+| **1 — Cadrage** | ~1h15 | 5–8 | Ask → Plan | Analyser le défi, définir le MVP, choisir l'archi |
+| **2 — Setup** | ~1h15 | 8–10 | Plan → Agent | Générer la structure du projet, config de base |
+| **3 — Production** | ~5h (2 blocs) | 10–12 | Agent | Composants, pipeline IA, corrections de bugs |
+| **4 — Finalisation** | ~1h30 | 8–10 | Agent | Mock data, intégration, README |
+| **5 — Pitch** | ~1h30 | 5–7 | Ask → Agent | Plan slides, script pitch, réponses jury |
 | **Réserve** | — | 5–12 | — | Imprévus, bugs bloquants |
 | **Total** | | **43–62** | | |
 
@@ -137,7 +137,7 @@ En pratique, l'objectif est : **choisir le mode adapté, fournir le contexte per
 
 | Rôle | Utilisation de Bob | Budget indicatif |
 |---|---|---|
-| **Lead Dev** | Architecture, intégration, bugs bloquants | 40–50 coins |
+| **Intégrateur** | Architecture, intégration, bugs bloquants | 40–50 coins |
 | **Dev IA/Data** | Pipeline IA, prompts, parsing données | 40–50 coins |
 | **UI/UX** | Génération de composants front, wireframes → code | 30–40 coins |
 | **PM/Pitcher** | Analyse défi, plan slides, script pitch | 20–30 coins |

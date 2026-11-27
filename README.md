@@ -1,22 +1,22 @@
-# Hackathon IA for Impact 2026 — Guide pratique avec IBM Bob
+# Hackathons La Mêlée Numérique — Guide pratique avec IBM Bob
 
-> La Mêlée Numérique · Toulouse · 9–10 octobre 2026
+> La Mêlée Numérique · Hackathons de 12h max
 > Dix fiches pour préparer son environnement, construire un MVP en équipe et présenter une démonstration crédible.
 
 ## 1. À quoi sert ce dépôt ?
 
-Ce dépôt rassemble des fiches pratiques pour accompagner les participants au Hackathon IA for Impact 2026 avec [IBM Bob](https://bob.ibm.com).
+Ce dépôt rassemble des fiches pratiques pour accompagner les participants aux hackathons de La Mêlée Numérique avec [IBM Bob](https://bob.ibm.com).
 
 Vous y trouverez des explications, des prompts à adapter, des procédures de travail en équipe et des critères pour vérifier votre progression.
 
 Le parcours vise un résultat concret : **un MVP — produit minimum viable — centré sur un utilisateur, fonctionnel sur un cas représentatif et démontrable avec des limites clairement annoncées**.
 
-Les exemples sont adaptés à une équipe de quatre à cinq personnes. Ajustez les rôles, les technologies et le budget à votre situation.
+Les exemples valent pour une équipe de deux à cinq personnes. Ajustez les rôles, les technologies et le budget à votre situation.
 
 ## 2. Par où commencer ?
 
 1. **Découvrez Bob** avec la [fiche 00](00_bob_intro.md).
-2. **Préparez votre poste et vos questions** avec la [fiche 04](04_hack_etape0_prephackathon.md).
+2. **Préparez votre poste et vos questions** avec la [fiche 04](04_hack_preparation.md).
 3. Consultez la [fiche 01](01_bob_bobcoin.md) pour suivre votre consommation et la [fiche 02](02_bob_projet_equipe.md) pour organiser le travail en équipe.
 4. Si vous avez besoin de recherche web, consultez la [fiche 03](03_bob_mcp_web.md).
 5. Pendant le hackathon, suivez les étapes des **fiches 05 à 09**.
@@ -45,7 +45,7 @@ Set-Location melee_hackathon_2026
 
 Dans Bob, sélectionnez **File → Open Folder**, puis ouvrez le dossier `melee_hackathon_2026`.
 
-**Ce dépôt contient les supports de préparation.** Le code du MVP sera développé dans un dépôt d'équipe distinct, créé pendant le cadrage. Utilisez alors l'URL communiquée par votre Lead Dev.
+**Ce dépôt contient les supports de préparation.** Le code du MVP sera développé dans un dépôt d'équipe distinct, créé pendant le Cadrage. Utilisez alors l'URL communiquée par votre intégrateur.
 
 Si vous avez déjà cloné les fiches, réutilisez votre copie existante.
 
@@ -64,31 +64,33 @@ Si vous avez déjà cloné les fiches, réutilisez votre copie existante.
 
 | Fiche                                                    | Résultat recherché                                                                         |
 | -------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [04 — Pré-hackathon](04_hack_etape0_prephackathon.md)    | Un environnement prêt et des questions utiles pour les sponsors.                           |
-| [05 — Découverte et cadrage](05_hack_etape1_cadrage.md)  | Un utilisateur, un problème, un MVP et un scénario de démonstration retenus.               |
-| [06 — Architecture et setup](06_hack_etape2_setup.md)    | Un premier parcours connecté, un squelette partagé et le principal risque technique testé. |
-| [07 — Production nocturne](07_hack_etape3_production.md) | La fonction centrale du MVP réalisée et intégrée dans la version commune.                  |
-| [08 — Finalisation](08_hack_etape4_finalisation.md)      | Une démonstration reproductible, une solution de secours et une version identifiée.        |
-| [09 — Pitch et démo](09_hack_etape5_pitch.md)            | Une présentation répétée, factuelle et adaptée au temps de passage.                        |
+| [04 — Préparation](04_hack_preparation.md)        | Un environnement prêt et des questions utiles pour les organisateurs.                      |
+| [05 — Cadrage](05_hack_cadrage.md)                | Un utilisateur, un problème, un MVP et un scénario de démonstration retenus.               |
+| [06 — Setup](06_hack_setup.md)                    | Un premier parcours connecté, un squelette partagé et le principal risque technique testé. |
+| [07 — Production](07_hack_production.md)          | La fonction centrale du MVP réalisée et intégrée dans la version commune.                  |
+| [08 — Finalisation](08_hack_finalisation.md)      | Une démonstration reproductible, une solution de secours et une version identifiée.        |
+| [09 — Pitch](09_hack_pitch.md)                    | Une présentation répétée, factuelle et adaptée au temps de passage.                        |
 
-## 4. Les jalons de travail
+## 4. Planning indicatif (12h max)
 
-Les créneaux ci-dessous constituent le parcours de travail proposé dans les fiches. Les consignes de l'organisation prévalent pour les horaires, les livrables et le passage devant le jury.
+Le parcours se fait en deux blocs de 6h. Les durées sont indicatives : adaptez-les au format de votre hackathon. Les consignes des organisateurs prévalent pour le déroulé, les livrables et le passage devant le jury.
 
-| Créneau                      | Priorité   | Résultat attendu                                                                    |
-| ---------------------------- | ---------- | ----------------------------------------------------------------------------------- |
-| **Avant vendredi 17 h**      | Préparer   | Bob opérationnel, accès vérifiés, briefs lus et questions préparées.                |
-| **Vendredi 17 h–22 h**       | Cadrer     | Un seul MVP retenu, un hors périmètre explicite et des rôles répartis.              |
-| **Vendredi 22 h–samedi 2 h** | Connecter  | Un parcours minimal exécutable et le risque technique principal testé.              |
-| **Samedi 2 h–7 h**           | Réaliser   | La fonction centrale fonctionne sur un cas représentatif dans la version partagée.  |
-| **Samedi 7 h–13 h**          | Stabiliser | Démonstration et secours testés, README utilisable, version de référence conservée. |
-| **Samedi 13 h–17 h**         | Répéter    | Présentation chronométrée, transitions maîtrisées et réponses au jury préparées.    |
+| Bloc   | Phase                  | Durée   | Priorité   | Résultat attendu                                                                    |
+| ------ | ---------------------- | ------- | ---------- | ----------------------------------------------------------------------------------- |
+| Avant  | **Préparation**        | 30 min  | Préparer   | Bob opérationnel, accès vérifiés, brief lu et questions préparées. Faisable en amont. |
+| Bloc 1 | **Cadrage**            | ~1h15   | Cadrer     | Un seul MVP retenu, un hors périmètre explicite et des rôles répartis.              |
+| Bloc 1 | **Setup**              | ~1h15   | Connecter  | Un parcours minimal exécutable et le risque technique principal testé.              |
+| Bloc 1 | **Production**         | ~3h30   | Réaliser   | La fonction centrale fonctionne sur un cas représentatif dans la version partagée.  |
+| Bloc 2 | **Production et gel**  | ~1h30   | Réaliser   | Le périmètre est figé : plus de nouvelle fonctionnalité après le gel.               |
+| Bloc 2 | **Finalisation**       | ~1h30   | Stabiliser | Démonstration et secours testés, README utilisable, version de référence conservée. |
+| Bloc 2 | **Pitch**              | ~1h30   | Répéter    | Présentation chronométrée, transitions maîtrisées et réponses au jury préparées.    |
+| Bloc 2 | **Marge**              | ~1h30   | —          | Imprévus, pauses, retards.                                                          |
 
-**Repère de planification : vendredi 22 h → samedi 13 h représente 15 heures écoulées**, pauses, intégration et tests compris.
+**Repère de planification : 12h au total, pauses, intégration et tests compris.** Ce n'est pas 12h de développement effectif par personne.
 
-Le jalon de **13 h** correspond à l'objectif de gel des fonctionnalités retenu dans cette méthode. Une correction exceptionnelle d'un défaut bloquant impose une nouvelle vérification de la version de démonstration.
+Le gel marque la fin de la Production : plus de nouvelle fonctionnalité. Une correction exceptionnelle d'un défaut bloquant impose une nouvelle vérification de la version de démonstration.
 
-La préparation du pitch commence en parallèle du développement. Une équipe prête peut avancer sans attendre le créneau suivant.
+La préparation du pitch commence en parallèle du développement. Une équipe prête peut avancer sans attendre la phase suivante.
 
 ## 5. Bien utiliser Bob pendant le hackathon
 
@@ -122,9 +124,9 @@ Si vous utilisez Tavily, distinguez **la consommation Bob** et **les crédits du
 
 ## 6. Travailler sur une version commune
 
-* Le Lead Dev prépare le squelette et annonce quand il est disponible.
+* L'intégrateur (désigné ou tournant, optionnel) prépare le squelette et annonce quand il est disponible.
 * Chaque membre clone le dépôt d'équipe une seule fois et prépare son environnement local.
-* Les contributions suivent la procédure de branches et de pull requests définie par l'équipe.
+* Mode simple par défaut : commits fréquents sur `main`, `git pull` avant chaque `push`. Les branches et pull requests sont une option avancée (fiche 02).
 * Après intégration, le parcours principal est vérifié sur la version partagée.
 * Les découvertes utiles sont partagées dans le chat d'équipe. Une personne désignée consigne les décisions validées dans `docs/bob-notes.md`.
 
@@ -146,9 +148,7 @@ Avant le pitch, conservez une version identifiée, rejouez le scénario dans les
 
 ## 8. Documents complémentaires et références
 
-Ce dépôt contient les dix fiches et ce README. Les briefs sponsors, le programme officiel et la méthodologie cités dans certaines fiches ne sont pas inclus dans cette version du dépôt.
-
-Les liens vers `../Défis/`, `../Organisation/` et `../Méthodologie/` supposent que ces documents sont disponibles dans l'arborescence locale correspondante. Récupérez-les auprès de l'organisation et vérifiez les consignes applicables à votre défi.
+Ce dépôt contient les dix fiches et ce README. Le brief, le programme et les critères d'évaluation de votre hackathon sont fournis par les organisateurs : vérifiez-les avant de démarrer.
 
 ### Documentation des outils
 
@@ -161,4 +161,4 @@ Les liens vers `../Défis/`, `../Organisation/` et `../Méthodologie/` supposent
 
 ---
 
-*Hackathon IA for Impact 2026 · La Mêlée Numérique · Toulouse · 9–10 octobre 2026*
+*La Mêlée Numérique · Hackathons — guide pratique avec IBM Bob*

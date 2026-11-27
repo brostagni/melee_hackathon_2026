@@ -1,13 +1,11 @@
-# Étape 1 — Découverte & cadrage
-> Fiche 05 · Vendredi 9 octobre, 17h → 22h
-
-📚 **Programme** : [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf) · **Méthode** : [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+# Cadrage — découverte & choix du MVP
+> Fiche 05 · Cadrage · ~1h15
 
 ## 1. Objectif
 
-Comprendre le besoin avec le sponsor, choisir un défi et formuler un MVP démontrable. Le programme prévoit l'accueil, la présentation des challenges, la constitution des équipes, les échanges avec les sponsors et des temps d'aide à l'idéation jusqu'au Pizza Time. 📚 [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf)
+Comprendre le besoin avec le sponsor, choisir un défi et formuler un MVP démontrable. Échanger avec les organisateurs ou sponsors si possible, et choisir un seul sujet.
 
-## 2. Livrables attendus à 22h
+## 2. Livrables attendus en fin de Cadrage
 
 - Défi choisi et problème reformulé.
 - Utilisateur principal identifié.
@@ -28,16 +26,15 @@ Comprendre le besoin avec le sponsor, choisir un défi et formuler un MVP démon
 
 ### Gabarit de répartition des rôles
 
-> À remplir en équipe pendant l'étape 1. Ce gabarit est une base — adaptez-le à votre équipe réelle.
+> À remplir en équipe pendant le Cadrage. Ce gabarit est une base — adaptez-le à votre équipe réelle.
 
-| Rôle | Responsabilité principale | Périmètre Git |
+| Taille d'équipe | Rôles | Responsabilité principale |
 |---|---|---|
-| **Lead Dev** | Crée le dépôt GitHub, lance `/init`, configure `.bob/`, orchestre les branches | Racine du projet, `AGENTS.md`, `.bob/` |
-| **Dev Backend** | API, logique métier, accès aux données | `/backend`, `/api`, `/data` |
-| **Dev Frontend / IA** | Interface utilisateur, intégration des appels IA | `/frontend`, `/src`, intégration API IA |
-| **PM / Pitcher** | Scénario de démo, slides, coordination avec le sponsor, pitch | `/docs`, `/pitch` |
+| 2 personnes | **Builder** (dev + intégration) · **Pitcher/Produit** | Builder : code, intégration, dépôt. Pitcher/Produit : scénario de démo, slides, pitch |
+| 3 personnes | **Intégrateur-Dev** · **Dev/IA** · **Pitcher/Produit** | Intégrateur-Dev : dépôt + code. Dev/IA : fonctions et appels IA. Pitcher/Produit : démo et pitch |
+| 4-5 personnes | **Intégrateur** · **Backend** · **Frontend/IA** · **Produit/Pitcher** + renfort (tests, données, docs) | Intégrateur : dépôt et configuration. Backend : API, logique, données. Frontend/IA : interface, appels IA. Produit/Pitcher : démo, slides, pitch |
 
-> Un membre peut cumuler deux rôles si l'équipe est petite (ex : Lead Dev + Backend). La responsabilité principale du PM/Pitcher est la narration et la coordination — il prépare le pitch pendant que les devs codent.
+> « Intégrateur » : rôle désigné ou tournant, optionnel. Il crée le dépôt GitHub, lance `/init`, configure `.bob/` et annonce « squelette en ligne ». La responsabilité principale du Produit/Pitcher est la narration et la coordination — il prépare le pitch pendant que les autres codent.
 
 ### Format de phrase MVP
 
@@ -50,12 +47,12 @@ Utiliser **Ask**, puis **Plan**. Ask sert à clarifier le brief ; Plan prépare 
 ### Prompt générique de cadrage
 
 ```
-[Plan] Voici l'analyse du défi (sortie de l'étape 0) et les réponses du sponsor.
+[Plan] Voici l'analyse du défi (sortie de la Préparation) et les réponses du sponsor.
 
-Contrainte absolue : la démo doit fonctionner de bout en bout avant 13h samedi.
-Le temps disponible est de 15h écoulées (Ven 22h → Sam 13h), pauses, intégration
-et tests inclus — ce n'est pas 15h de développement effectif par personne.
-L'équipe est de 4 à 5 personnes partant de zéro.
+Contrainte absolue : la démo doit fonctionner de bout en bout avant le gel du code.
+Le temps disponible est d'environ 6h de développement (Setup + Production, hors pauses,
+intégration et tests) — ce n'est pas 6h de développement effectif par personne.
+L'équipe est de 2 à 5 personnes partant de zéro.
 
 Propose trois MVP en tenant compte de ce délai.
 Pour chacun : utilisateur, promesse, parcours de démo en 3 étapes max,
@@ -72,13 +69,13 @@ Le jury doit comprendre en 2 min.
 Le choix final appartient à l'équipe, à partir de ces propositions et des vérifications effectuées.
 Ne génère aucun code.
 
-[ANALYSE DU DÉFI — sortie de l'étape 0]
+[ANALYSE DU DÉFI — sortie de la Préparation]
 [RÉPONSES DU SPONSOR]
 ```
 
 ### Gabarit de validation — ce que la sortie doit contenir
 
-> Cinq éléments suffisent pour passer à l'étape 2. Vérifiez-les sur le MVP **retenu** — les options abandonnées n'ont pas besoin d'être documentées exhaustivement.
+> Cinq éléments suffisent pour passer au Setup. Vérifiez-les sur le MVP **retenu** — les options abandonnées n'ont pas besoin d'être documentées exhaustivement.
 
 **Sur le MVP retenu :**
 - [ ] Un utilisateur et un problème précis
@@ -89,52 +86,51 @@ Ne génère aucun code.
 
 **Sur la comparaison des trois options :**
 - [ ] Pour chaque MVP : faisabilité estimée (favorable / incertaine / défavorable), hypothèses nécessaires et réduction de périmètre possible
-- [ ] Un seul MVP retenu, avec une justification liée au délai de 15h, pas seulement à l'impact
+- [ ] Un seul MVP retenu, avec une justification liée au délai de 12h, pas seulement à l'impact
 
-**Ce qui bloque le passage à l'étape 2 :**
+**Ce qui bloque le passage au Setup :**
 - MVP retenu non démontrable sans accès à une source externe non testée *et* aucune solution de secours définie
 - Plusieurs MVP retenus sans choix tranché
 
 > **Note** : la sortie réelle de Bob dépend de votre conversation. Le choix final appartient à l'équipe, à partir des propositions de Bob et des vérifications effectuées.
 
-📚 [`Fiche défi Lallemand`](../Défis/Lallemand%20Plant%20Care%20-%20FICHE%20DEFI%20Hackathon%20IA%20FOR%20IMPACT%202026.pptx)
+## 5. Fin de Cadrage — préparer le terrain technique
 
-## 5. Fin d'étape 1 — préparer le terrain technique (vers 21h30)
+Avant de passer à l'implémentation (Setup), l'Intégrateur (désigné ou tournant, optionnel) crée le dépôt GitHub pendant que les autres membres préparent leurs machines.
 
-Avant de passer à l'implémentation (étape 2, 22h), le Lead Dev crée le dépôt GitHub pendant que les autres membres préparent leurs machines.
-
-**Lead Dev :**
+**Intégrateur :**
 
 1. Aller sur [github.com](https://github.com) → **New repository**.
-2. Nom du projet (ex : `hackathon-2026-equipe`), visibilité **Private**, cocher **Add a README file** → **Create repository**.
-3. Copier l'URL HTTPS affichée (bouton **Code** → **HTTPS**), par exemple : `https://github.com/equipe/hackathon-2026-equipe.git`.
+2. Nom du projet (ex : `hackathon-equipe`), visibilité **Private**, cocher **Add a README file** → **Create repository**.
+3. Copier l'URL HTTPS affichée (bouton **Code** → **HTTPS**), par exemple : `https://github.com/equipe/hackathon-equipe.git`.
 4. Inviter les membres : **Settings → Collaborators → Add people** → saisir leur nom d'utilisateur GitHub.
 5. Ouvrir un terminal, se placer dans le dossier de travail, cloner le repo en local, puis l'ouvrir dans Bob :
    ```bash
    cd ~/Documents/BobIA          # Mac/Linux
    # cd "$env:USERPROFILE\Documents\BobIA"   # Windows PowerShell
 
-   git clone https://github.com/equipe/hackathon-2026-equipe.git
-   cd hackathon-2026-equipe
+   git clone https://github.com/equipe/hackathon-equipe.git
+   cd hackathon-equipe
    # → File → Open Folder dans Bob : sélectionner ce dossier
    ```
 6. Partager l'URL dans le chat d'équipe (WhatsApp, Discord…) pour que les membres puissent vérifier leur accès.
-7. Une fois le squelette pushé (début étape 2), annoncer séparément dans le chat : « squelette en ligne, vous pouvez cloner ».
+7. Une fois le squelette pushé (début du Setup), annoncer séparément dans le chat : « squelette en ligne, vous pouvez cloner ».
 
 **Membres (dès réception de l'URL) :**
 
 1. Accepter l'invitation GitHub reçue par email.
 2. Vérifier l'accès : ouvrir l'URL dans un navigateur, le dépôt doit être visible.
-3. Attendre l'annonce du Lead Dev (« squelette en ligne ») avant de cloner — le squelette applicatif n'est pas encore disponible jusqu'au début de l'étape 2.
+3. Attendre l'annonce de l'Intégrateur (« squelette en ligne ») avant de cloner — le squelette applicatif n'est pas encore disponible jusqu'au début du Setup.
 
 > La séquence complète `git clone` + ouverture dans Bob est dans la fiche [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md) § 11.
+> Mode simple par défaut : commits fréquents sur `main`, pull avant push. Branches/PR : option avancée (fiche [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md)).
 
 ## 6. Points de vigilance
 
-- Ne pas commencer l'implémentation tant que l'équipe ne sait pas répondre à « quoi, pour qui, comment le démontrer ? ». 📚 [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+- Ne pas commencer l'implémentation tant que l'équipe ne sait pas répondre à « quoi, pour qui, comment le démontrer ? ».
 - Une idée ambitieuse n'est pas un MVP si son parcours ne peut pas être démontré.
-- Pour Lallemand, une donnée extraite ne doit pas être présentée comme validée et toute information doit conserver sa source. 📚 [`Fiche défi Lallemand`](../Défis/Lallemand%20Plant%20Care%20-%20FICHE%20DEFI%20Hackathon%20IA%20FOR%20IMPACT%202026.pptx)
-- Pour iMSA, l'orientation humaine doit rester visible lorsque l'écart nécessite une vérification. 📚 [`iMSA.txt`](../Défis/iMSA.txt)
+- Une donnée extraite ne doit pas être présentée comme validée et toute information doit conserver sa source.
+- L'orientation humaine reste visible lorsqu'une vérification est nécessaire.
 
 ## 7. Checklist de sortie
 
@@ -142,7 +138,7 @@ Avant de passer à l'implémentation (étape 2, 22h), le Lead Dev crée le dép�
 - [ ] Phrase MVP validée par toute l'équipe.
 - [ ] Scénario de démo écrit en quelques étapes.
 - [ ] Hors périmètre explicite.
-- [ ] Rôles répartis selon le gabarit (Lead Dev, Backend, Frontend/IA, PM/Pitcher).
+- [ ] Rôles répartis selon le gabarit, selon la taille de l'équipe.
 - [ ] Risques et hypothèses notés.
-- [ ] Dépôt GitHub créé par le Lead Dev, URL partagée, accès vérifié par au moins un autre membre.
-- [ ] Budget BobCoin de l'étape respecté et réserve conservée. 📚 [`01_bob_bobcoin.md`](01_bob_bobcoin.md)
+- [ ] Dépôt GitHub créé par l'Intégrateur, URL partagée, accès vérifié par au moins un autre membre.
+- [ ] Budget BobCoin de la phase respecté et réserve conservée. 📚 [`01_bob_bobcoin.md`](01_bob_bobcoin.md)

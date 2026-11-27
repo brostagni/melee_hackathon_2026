@@ -1,7 +1,18 @@
 # Ouvrir Bob et travailler en équipe
-> Fiche 02 · Hackathon IA for Impact 2026
+> Fiche 02 · La Mêlée Numérique
 
 📚 **Documentation Bob** : [Quickstart — Set up your workspace](https://bob.ibm.com/docs/ide/getting-started/quickstart) · [Start a project with `/init`](https://bob.ibm.com/docs/ide/getting-started/tutorials/start-a-project) · [Règles projet](https://bob.ibm.com/docs/ide/configuration/rules) · [Configuration MCP](https://bob.ibm.com/docs/ide/configuration/mcp/mcp-in-bob)
+
+---
+
+## Version express (équipe de 2 à 3, 12h max)
+
+1. **Accès Bob** : chacun crée le sien — voir « Créer son accès Bob » ci-dessous.
+2. **Un seul dépôt GitHub**, créé par l'intégrateur (désigné ou tournant), qui invite l'équipe.
+3. **`/init`** sur un squelette minimal, puis **`AGENTS.md`** partagé (relu et corrigé).
+4. **Commits fréquents sur `main`**, `git pull` avant chaque `push`.
+5. **`docs/bob-notes.md`** tenu par une seule personne.
+6. Le reste de la fiche (rules `.bob/` détaillées, branches et Pull Requests, MCP partagé) = **avancé, optionnel**.
 
 ---
 
@@ -64,7 +75,7 @@ Tous les projets clonés s'y retrouveront dans des sous-dossiers :
 ```
 ~/Documents/BobIA/
 ├── Melee_Hackaton/              ← ce dossier de préparation
-└── hackathon-2026-equipe/       ← le projet d'équipe créé le soir du hackathon
+└── hackathon-equipe/            ← le projet d'équipe créé au démarrage du hackathon
 ```
 
 ### Quel terminal utiliser ?
@@ -89,7 +100,7 @@ Le raccourci pour ouvrir le chat Bob : `Option + Cmd + B` sur Mac, `Ctrl + Alt +
 
 **Pour qui** : chaque membre de l'équipe, individuellement, pour se familiariser avec les fiches et explorer les défis. Pas de GitHub, pas de partage — chacun travaille sur sa propre copie locale des fiches de préparation.
 
-> 💡 Chacun explore les défis à son propre rythme, selon son rôle. Ce qui limite les doublons, c'est de se répartir les sujets et de partager les synthèses — pas de faire les mêmes recherches en parallèle. Les décisions validées sont à consigner dans `bob-notes.md` (voir §8).
+> 💡 Chacun explore le sujet à son propre rythme, selon son rôle. Ce qui limite les doublons, c'est de se répartir les sujets et de partager les synthèses — pas de faire les mêmes recherches en parallèle. Les décisions validées sont à consigner dans `bob-notes.md` (voir §8).
 
 1. Lancer Bob et se connecter avec son IBMid.
 2. **File → Open Folder** → naviguer jusqu'à `~/Documents/BobIA/Melee_Hackaton` (ou l'emplacement où vous avez placé ces fiches) → sélectionner ce dossier.
@@ -100,7 +111,7 @@ Le raccourci pour ouvrir le chat Bob : `Option + Cmd + B` sur Mac, `Ctrl + Alt +
 
 ### Situation B — Le soir du hackathon : rejoindre le projet d'équipe
 
-**Pour qui** : les membres de l'équipe (pas le Lead Dev — il crée le projet, voir §11). À faire dès que le Lead Dev a pushé et partagé l'URL dans le chat d'équipe.
+**Pour qui** : les membres de l'équipe (pas l'intégrateur — il crée le projet, voir §11). À faire dès que l'intégrateur a pushé et partagé l'URL dans le chat d'équipe.
 
 **Étape 1 — Se placer dans le bon dossier**
 
@@ -113,13 +124,13 @@ cd $env:USERPROFILE\Documents\BobIA   # Windows PowerShell
 
 **Étape 2 — Télécharger le projet**
 
-Remplacer l'URL ci-dessous par celle communiquée par le Lead Dev dans le chat d'équipe :
+Remplacer l'URL ci-dessous par celle communiquée par l'intégrateur dans le chat d'équipe :
 
 ```bash
-git clone https://github.com/equipe/hackathon-2026-equipe.git
-# → crée un sous-dossier hackathon-2026-equipe/ avec tout le projet dedans
+git clone https://github.com/equipe/hackathon-equipe.git
+# → crée un sous-dossier hackathon-equipe/ avec tout le projet dedans
 
-cd hackathon-2026-equipe
+cd hackathon-equipe
 # → entre dans ce dossier
 ```
 
@@ -127,7 +138,7 @@ cd hackathon-2026-equipe
 
 **Étape 3 — Ouvrir le projet dans Bob**
 
-Dans Bob : **File → Open Folder** → naviguer jusqu'à `~/Documents/BobIA/hackathon-2026-equipe` → sélectionner ce dossier.
+Dans Bob : **File → Open Folder** → naviguer jusqu'à `~/Documents/BobIA/hackathon-equipe` → sélectionner ce dossier.
 
 Si Bob demande *"Do you trust the authors ?"* → **Yes, I trust the authors**.
 
@@ -135,7 +146,7 @@ Si Bob demande *"Do you trust the authors ?"* → **Yes, I trust the authors**.
 
 Vérifier que `AGENTS.md` et `.bob/` sont visibles dans l'explorateur Bob.
 
-> ⚠️ Ouvrir le bon dossier est critique. Si vous ouvrez `BobIA/` au lieu de `BobIA/hackathon-2026-equipe/`, `AGENTS.md` peut ne pas être chargé automatiquement comme contexte projet par Bob.
+> ⚠️ Ouvrir le bon dossier est critique. Si vous ouvrez `BobIA/` au lieu de `BobIA/hackathon-equipe/`, `AGENTS.md` peut ne pas être chargé automatiquement comme contexte projet par Bob.
 
 ---
 
@@ -160,7 +171,7 @@ Sans configuration partagée, chaque membre de l'équipe Bob :
 ## 5. Architecture des fichiers Bob d'un projet
 
 ```
-hackathon-2026-equipe/
+hackathon-equipe/
 ├── AGENTS.md                        ← Contexte global projet (chargé par Bob au démarrage)
 ├── docs/
 │   └── bob-notes.md                 ← Décisions d'équipe partagées (voir §8)
@@ -230,7 +241,7 @@ La commande `/init` est à lancer **après avoir créé le squelette applicatif 
 
 ---
 
-## 7. Créer les règles d'équipe dans `.bob/rules/`
+## 7. Créer les règles d'équipe dans `.bob/rules/` *(avancé, optionnel)*
 
 Les rules sont des fichiers Markdown chargés automatiquement par Bob à **chaque conversation**, dans **tous les modes**.
 
@@ -293,16 +304,17 @@ Les règles projet ont la priorité. Elles s'appliquent à tous les membres de l
 # Organisation de l'équipe
 
 ## Rôles
-- @alice : Lead Dev Backend (Python/FastAPI)
+- @alice : Intégratrice, Backend (Python/FastAPI)
 - @bob-dev : Dev IA/Data (pipelines, modèles)
 - @carol : UI/UX + Frontend (React)
 - @david : PM / Pitcher (pas de code — slides, démo, pitch)
 
 ## Conventions Git
-- Branche principale : main (protégée après le premier push)
-- Format des branches : feat/nom-feature, fix/nom-bug
+- Mode simple par défaut : commits fréquents sur `main`, pull avant push. Branches et Pull Requests = mode avancé, optionnel.
 - Commits : "feat: description", "fix: description", "docs: description"
-- Pas de push direct sur main — Pull Request obligatoire
+- (Avancé, optionnel) Branche principale : main (protégée après le premier push)
+- (Avancé, optionnel) Format des branches : feat/nom-feature, fix/nom-bug
+- (Avancé, optionnel) Pas de push direct sur main — Pull Request obligatoire
 
 ## Périmètres
 - Alice et Bob-dev coordonnent avec Carol avant de toucher /frontend
@@ -340,34 +352,34 @@ Chaque membre poste dans le chat d'équipe les découvertes utiles, en quelques 
 
 **Étape 2 — Une personne désignée consigne les décisions validées**
 
-Une seule personne (le Lead Dev, ou une personne désignée en début de hackathon) est responsable de `docs/bob-notes.md`. Elle lit les décisions partagées dans le chat, consigne celles que l'équipe a validées, et les publie selon la procédure Git commune (voir §11).
+Une seule personne (l'intégrateur, ou une personne désignée en début de hackathon) est responsable de `docs/bob-notes.md`. Elle lit les décisions partagées dans le chat, consigne celles que l'équipe a validées, et les publie selon la procédure Git commune (voir §11).
 
 > **Pourquoi une seule personne ?** Si plusieurs membres modifient `bob-notes.md` en même temps sur des branches différentes, les décisions se retrouvent dispersées et difficiles à réconcilier sous pression hackathon.
 
 **Étape 3 — Les autres membres récupèrent les notes**
 
-Après fusion de la PR, les notes sont disponibles dans `main`. Elles arrivent lors de la synchronisation habituelle du projet — par exemple au moment de mettre à jour sa branche de travail depuis `main`. Un `git pull` sur une branche personnelle ne récupère pas automatiquement les changements de `main`.
+Après le push, les notes sont disponibles dans `main` : un `git pull` suffit. *(Avancé, avec branches : elles arrivent après fusion de la PR, en mettant à jour sa branche de travail depuis `main` — un `git pull` sur une branche personnelle ne récupère pas automatiquement les changements de `main`.)*
 
-### Format recommandé pour `bob-notes.md`
+### Format recommandé pour `bob-notes.md` *(avancé, optionnel)*
 
 ```markdown
 # Bob Notes — Décisions équipe
 
-## [Ven 22h15] Architecture retenue
+## [Cadrage] Architecture retenue
 - Backend : FastAPI + SQLite
-- Pas de Redis, trop complexe pour 24h
+- Pas de Redis, trop complexe pour 12h
 - Validé par l'équipe
 
-## [Sam 02h30] Prompt OpenAI
+## [Production] Prompt OpenAI
 Paramètres validés sur nos données de test — vérifier l'identifiant exact du modèle avec votre compte hackathon
 
-## [Sam 07h00] Bug parsing CSV
+## [Finalisation] Bug parsing CSV
 Séparateur `;` pas `,` — corrigé dans /backend/parser.py ligne 42
 ```
 
 ---
 
-## 9. Règles spécifiques par mode
+## 9. Règles spécifiques par mode *(avancé, optionnel)*
 
 Certaines règles ne s'appliquent qu'à un mode précis.
 
@@ -396,7 +408,7 @@ Certaines règles ne s'appliquent qu'à un mode précis.
 
 ---
 
-## 10. Partager la configuration MCP
+## 10. Partager la configuration MCP *(avancé, optionnel)*
 
 Le fichier `.bob/mcp.json` configure les serveurs MCP (outils externes : recherche web, APIs…) **au niveau projet**, partagés avec toute l'équipe.
 
@@ -430,6 +442,8 @@ Partager `mcp.json` ne suffit pas si le serveur nécessite une clé API. Procéd
 
 ## 11. Séquence complète — qui fait quoi, dans quel ordre
 
+> **Mode simple par défaut : commits fréquents sur `main`, pull avant push. Branches et Pull Requests = mode avancé, optionnel.**
+
 📚 [Standardize Bob's behavior across your team](https://bob.ibm.com/docs/ide/getting-started/tutorials/standardize-bobs-behavior)
 
 ### Rappel : la logique Git en 3 temps
@@ -444,13 +458,13 @@ git push     → envoyer la photo sur GitHub, visible par toute l'équipe ("je p
 
 Sans `push`, personne d'autre ne voit vos modifications. Sans `commit`, vous ne pouvez pas `push`.
 
-> **Procédure normale après l'initialisation :** toute modification passe par une branche, un commit, un push de cette branche, puis une Pull Request vers `main`. Le bloc Lead Dev ci-dessous est l'unique exception : le tout premier push se fait directement sur `main` avant que la protection soit activée.
+> **Procédure avancée (optionnelle) :** toute modification passe par une branche, un commit, un push de cette branche, puis une Pull Request vers `main`. Le bloc intégrateur ci-dessous est l'unique exception : le tout premier push se fait directement sur `main` avant que la protection soit activée.
 
 ---
 
-### Bloc Lead Dev — à faire une seule fois, dès 22h (fin d'étape 1)
+### Bloc intégrateur — à faire une seule fois, en fin de Cadrage
 
-> **Si le dépôt n'a pas déjà été créé à l'étape 1** (fiche 05 § 4b), commencer par les étapes 1 et 2 ci-dessous. Si le dépôt existe déjà, passer directement à l'étape 3.
+> **Si le dépôt n'a pas déjà été créé en Cadrage** (fiche 05 § 5), commencer par les étapes 1 et 2 ci-dessous. Si le dépôt existe déjà, passer directement à l'étape 3.
 
 ```bash
 # 0. Se placer dans le bon dossier de travail
@@ -460,18 +474,18 @@ cd ~/Documents/BobIA        # Mac/Linux
 # 1. Créer le dépôt sur GitHub
 #    → github.com → "New repository" → nom du projet → Create
 #    → inviter les membres de l'équipe (Settings → Collaborators)
-#    → copier l'URL HTTPS affichée (ex : https://github.com/equipe/hackathon-2026-equipe.git)
+#    → copier l'URL HTTPS affichée (ex : https://github.com/equipe/hackathon-equipe.git)
 
 # 2. Cloner en local (une seule fois — on reste dans BobIA/)
-git clone https://github.com/equipe/hackathon-2026-equipe.git
-cd hackathon-2026-equipe
-# → on est maintenant dans ~/Documents/BobIA/hackathon-2026-equipe/
+git clone https://github.com/equipe/hackathon-equipe.git
+cd hackathon-equipe
+# → on est maintenant dans ~/Documents/BobIA/hackathon-equipe/
 
-# 3. Ouvrir ce dossier dans Bob : File → Open Folder → BobIA/hackathon-2026-equipe
+# 3. Ouvrir ce dossier dans Bob : File → Open Folder → BobIA/hackathon-equipe
 #    Puis ouvrir le terminal Bob : Terminal → New Terminal
 
 # 4. Créer le squelette minimal du projet avec Bob (mode Agent)
-#    → prompt : voir fiche 06 §4
+#    → prompt : voir fiche 06 § 5
 #    → critère de succès : le projet démarre avec une commande
 
 # 5. Vérifier que l'application démarre
@@ -507,7 +521,7 @@ git diff --cached
 git commit -m "feat: squelette initial + configuration Bob"
 git push
 
-# 12. Configurer la protection de main sur GitHub
+# 12. (Avancé, optionnel) Configurer la protection de main sur GitHub
 #     → Settings → Branches → Add rule → "main" → Require pull request
 #     → À faire APRÈS le premier push, pas avant
 ```
@@ -516,7 +530,7 @@ git push
 
 ---
 
-### Bloc membres — à faire dès que le Lead Dev a pushé
+### Bloc membres — à faire dès que l'intégrateur a pushé
 
 ```bash
 # 0. Se placer dans le bon dossier de travail
@@ -524,12 +538,12 @@ cd ~/Documents/BobIA        # Mac/Linux
 # cd $env:USERPROFILE\Documents\BobIA   # Windows PowerShell
 
 # 1. Télécharger le projet (une seule fois)
-#    Remplacer l'URL par celle communiquée par le Lead Dev dans le chat d'équipe
-git clone https://github.com/equipe/hackathon-2026-equipe.git
-cd hackathon-2026-equipe
-# → on est maintenant dans ~/Documents/BobIA/hackathon-2026-equipe/
+#    Remplacer l'URL par celle communiquée par l'intégrateur dans le chat d'équipe
+git clone https://github.com/equipe/hackathon-equipe.git
+cd hackathon-equipe
+# → on est maintenant dans ~/Documents/BobIA/hackathon-equipe/
 
-# 2. Ouvrir ce dossier dans Bob : File → Open Folder → BobIA/hackathon-2026-equipe
+# 2. Ouvrir ce dossier dans Bob : File → Open Folder → BobIA/hackathon-equipe
 #    Si Bob demande "Do you trust the authors ?" → Yes, I trust the authors
 #    Puis ouvrir le terminal Bob : Terminal → New Terminal
 
@@ -552,12 +566,12 @@ cd hackathon-2026-equipe
 #    → Vérifier que Bob mentionne la stack et les conventions
 
 # 8. Vérifier que vous pouvez contribuer
-#    → Créer une branche de test : git checkout -b test/mon-prenom
-#    → Pousser : git push origin test/mon-prenom
-#    → La branche est visible sur GitHub = tout fonctionne
+#    → Mode simple : git pull, modifier un fichier, commit, git push sur main
+#    → Avancé (optionnel) : branche de test — git checkout -b test/mon-prenom puis git push origin test/mon-prenom
+#    → Votre commit (ou branche) est visible sur GitHub = tout fonctionne
 ```
 
-> Si Bob ne mentionne pas la stack ou répond en anglais → vérifier que le bon dossier est ouvert comme workspace (pas `BobIA/` mais bien `BobIA/hackathon-2026-equipe/`).
+> Si Bob ne mentionne pas la stack ou répond en anglais → vérifier que le bon dossier est ouvert comme workspace (pas `BobIA/` mais bien `BobIA/hackathon-equipe/`).
 
 ---
 
@@ -582,9 +596,9 @@ Un `AGENTS.md` de 500 lignes ou des `rules/` verbeux se retrouvent dans chaque r
 
 ---
 
-## 12. Checklist avant de démarrer le hacking (Ven 22h)
+## 12. Checklist avant de démarrer la Production
 
-### Lead Dev
+### Intégrateur
 - [ ] Dossier `~/Documents/BobIA/` créé sur sa machine
 - [ ] Dépôt créé sur GitHub et accès donnés aux membres
 - [ ] Dépôt cloné dans `BobIA/` (une seule fois)
@@ -597,7 +611,7 @@ Un `AGENTS.md` de 500 lignes ou des `rules/` verbeux se retrouvent dans chaque r
 - [ ] `docs/bob-notes.md` créé avec une première entrée de décision
 - [ ] `.bob/mcp.json.example` créé si MCP utilisé ; `.bob/mcp.json` dans `.gitignore` et `.bobignore`
 - [ ] Code **et** configuration commités et pushés ensemble (`git add .`)
-- [ ] Protection de `main` configurée sur GitHub après le premier push
+- [ ] *(avancé, optionnel)* Protection de `main` configurée sur GitHub après le premier push
 
 ### Chaque membre
 - [ ] Dossier `~/Documents/BobIA/` créé sur sa machine
@@ -608,7 +622,7 @@ Un `AGENTS.md` de 500 lignes ou des `rules/` verbeux se retrouvent dans chaque r
 - [ ] `AGENTS.md` et `.bob/` visibles dans l'explorateur Bob
 - [ ] Bob mentionne la stack et les conventions dans ses réponses (mode Ask)
 - [ ] Serveur MCP actif dans l'onglet MCP Bob (si utilisé) — test d'appel simple réalisé
-- [ ] Capable de créer une branche, commiter et ouvrir une PR
+- [ ] Capable de commiter et pusher sur `main` (pull avant push) — branche + PR : avancé, optionnel
 
 ---
 

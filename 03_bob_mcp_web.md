@@ -1,5 +1,5 @@
 # Ajouter la recherche web à Bob — MCP Tavily
-> Fiche 03 · Hackathon IA for Impact 2026
+> Fiche 03 · La Mêlée Numérique
 
 📚 **Configuration MCP Bob** : [Using MCP in Bob](https://bob.ibm.com/docs/ide/configuration/mcp/mcp-in-bob)
 📚 **Mentions URL Bob** : [Context mentions — URL mentions](https://bob.ibm.com/docs/ide/features/context-mentions#url-mentions)
@@ -24,9 +24,9 @@ Bob peut lire une page web dont tu connais l'adresse — sans Tavily, sans insta
 
 | Besoin | Méthode |
 |---|---|
-| Lire la page EPPO dont tu as déjà l'URL | `@https://gd.eppo.int/...` dans Bob |
-| « Quelles bases publiques existent pour les pesticides en Europe ? » | Tavily via Bob |
-| Lire la doc de l'API SNCF Open Data (URL connue) | Google → URL → `@https://...` dans Bob |
+| Lire une page de référence dont tu as déjà l'URL | `@https://exemple.org/...` dans Bob |
+| « Quelles bases publiques existent pour [domaine] en [région] ? » | Tavily via Bob |
+| Lire la doc d'une API open data de transport (URL connue) | Google → URL → `@https://...` dans Bob |
 | « Quels formats de justificatifs les mutuelles acceptent-elles ? » | Tavily via Bob |
 
 ---
@@ -71,13 +71,13 @@ La valeur `${TAVILY_API_KEY}` dans `mcp.json` est une substitution — Bob lit l
 
 **macOS / Linux** — ajouter dans `~/.zshrc` ou `~/.bashrc` :
 ```bash
-export TAVILY_API_KEY="tvly-VOTRE-CLE-ICI"
+export TAVILY_API_KEY="<votre-cle-tavily>"
 ```
 Puis relancer le terminal. **Note** : si Bob est lancé depuis le Finder (pas depuis un terminal), la variable peut ne pas être disponible. Dans ce cas, ouvrir Bob depuis un terminal avec `bob .` après avoir sourcé `.zshrc`.
 
 **Windows** (PowerShell) :
 ```powershell
-[System.Environment]::SetEnvironmentVariable("TAVILY_API_KEY","tvly-VOTRE-CLE-ICI","User")
+[System.Environment]::SetEnvironmentVariable("TAVILY_API_KEY","<votre-cle-tavily>","User")
 ```
 Puis redémarrer Bob.
 
@@ -109,7 +109,7 @@ Dans le chat Bob :
 
 ```
 Utilise l'outil Tavily pour chercher : quels formats de documents 
-accepte la MSA pour les remboursements de soins en France ?
+accepte [organisme] pour [démarche] en [pays] ?
 Indique le titre exact des pages trouvées, leur URL officielle, 
 les conditions d'accès (libre / inscription / payant) 
 et ce que la recherche n'a pas permis de confirmer.
@@ -154,31 +154,30 @@ Recherche web sur tout ce qui existe sur les APIs de transport en France
 
 ✅ Économique :
 ```
-Recherche Tavily : URL de la documentation officielle de l'API SNCF 
-open data pour les horaires TER — titre exact et lien direct
+Recherche Tavily : URL de la documentation officielle de l'API
+open data [opérateur] pour les horaires [réseau] — titre exact et lien direct
 ```
 
 ### Exemples de prompts pour le hackathon
 
-**Défi Lallemand — Veille réglementaire :**
+**Exemple A — Veille réglementaire :**
 ```
-Recherche Tavily : bases de données officielles d'homologation de produits 
-phytosanitaires accessibles par API ou téléchargement pour le Canada 
-(Santé Canada), les États-Unis (EPA) et l'Europe (EPPO).
-Pour chaque source : titre officiel, URL, conditions d'accès, 
+Recherche Tavily : bases de données officielles d'homologation de [type de produits]
+accessibles par API ou téléchargement pour [pays 1], [pays 2] et [région].
+Pour chaque source : titre officiel, URL, conditions d'accès,
 et ce que la recherche n'a pas pu confirmer.
 ```
 
-**Défi SNCF — Données horaires :**
+**Exemple B — Données horaires / open data :**
 ```
-Recherche Tavily : documentation développeur de l'API open data SNCF 
-pour horaires TER Occitanie — URL officielle et conditions d'accès.
+Recherche Tavily : documentation développeur de l'API open data de [opérateur]
+pour les horaires [réseau / région] — URL officielle et conditions d'accès.
 ```
 
-**Défi iMSA — Formats documents :**
+**Exemple C — Formats de documents :**
 ```
-Recherche Tavily : spécifications techniques des feuilles de soins 
-et justificatifs de remboursement MSA en France — source officielle et URL.
+Recherche Tavily : spécifications techniques des [type de document]
+et justificatifs de [démarche] en [pays] — source officielle et URL.
 ```
 
 ---

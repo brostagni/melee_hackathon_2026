@@ -1,15 +1,13 @@
-# Étape 2 — Architecture & setup
-> Fiche 06 · Vendredi 9 octobre, 22h → samedi 10 octobre, 2h (enveloppe maximale)
-
-📚 **Programme** : [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf) · **Méthode** : [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+# Setup — Architecture & squelette
+> Fiche 06 · Setup · ~1h15 (enveloppe max)
 
 ## 1. Objectif
 
-Sur les 15 h disponibles entre vendredi 22h et samedi 13h, cette étape en utilise 4. Elle doit donc permettre de **vérifier que le MVP peut être construit et intégré** : architecture décidée, squelette partagé qui démarre, premier parcours connecté fonctionnel (même avec des simulations), risque technique principal testé, tâches attribuées avec leurs interfaces.
+Sur les 12h du hackathon, le Setup utilise ~1h15. Il doit donc permettre de **vérifier que le MVP peut être construit et intégré** : architecture décidée, squelette partagé qui démarre, premier parcours connecté fonctionnel (même avec des simulations), risque technique principal testé, tâches attribuées avec leurs interfaces.
 
 « Afficher quelque chose » ne suffit pas. L'objectif est de prouver que la structure choisie permet de réaliser le parcours.
 
-## 2. Livrables attendus à 2h
+## 2. Livrables attendus en fin de Setup
 
 - Architecture minimale retenue et documentée.
 - Squelette partagé, reproductible sur une seconde machine.
@@ -27,26 +25,27 @@ Ce que « parcours connecté minimal » signifie selon le type de projet :
 
 ## 3. Déroulé indicatif
 
-| Créneau          | Priorité                                                                                        |
-| ---------------- | ----------------------------------------------------------------------------------------------- |
-| **22h–22h30**    | Confirmer l'architecture minimale, les interfaces entre composants et les responsabilités.      |
-| **22h30–23h30**  | Créer et partager le squelette ; tester en parallèle la dépendance la plus risquée.             |
-| **23h30–1h**     | Faire fonctionner un premier parcours connecté avec des données préparées.                      |
-| **1h–2h**        | Vérifier sur une seconde machine, intégrer les premiers éléments, préparer les tâches suivantes.|
+| Durée      | Priorité                                                                                        |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| **~10 min** | Confirmer l'architecture minimale, les interfaces entre composants et les responsabilités.      |
+| **~25 min** | Créer et partager le squelette ; tester en parallèle la dépendance la plus risquée.             |
+| **~25 min** | Faire fonctionner un premier parcours connecté avec des données préparées.                      |
+| **~15 min** | Vérifier sur une seconde machine, intégrer les premiers éléments, préparer les tâches suivantes.|
 
-Les 4h sont une enveloppe maximale. Une équipe prête plus tôt commence les fonctionnalités sans attendre 2h.
+Total ~1h15. C'est une enveloppe maximale : une équipe prête plus tôt commence les fonctionnalités sans attendre la fin du Setup.
 
 La préparation des données, les maquettes et le scénario de démonstration n'ont pas à attendre qu'un problème local d'installation soit résolu.
 
 ## 4. Actions — qui fait quoi
 
-> Le dépôt GitHub existe déjà (créé en fin d'étape 1 par le Lead Dev). L'URL a été partagée dans le chat d'équipe. Le Lead Dev reprend le dossier déjà cloné à l'étape 1 — pas besoin de recloner.
+> Le dépôt GitHub existe déjà (créé en fin de Cadrage par l'Intégrateur). L'URL a été partagée dans le chat d'équipe. L'Intégrateur reprend le dossier déjà cloné au Cadrage — pas besoin de recloner.
+> L'Intégrateur est un rôle optionnel, désigné ou tournant.
 
-### Lead Dev — dès 22h
+### Intégrateur — dès le début du Setup
 
 ```bash
-# 1. Reprendre le dossier cloné à l'étape 1
-cd hackathon-2026-equipe
+# 1. Reprendre le dossier cloné au Cadrage
+cd hackathon-equipe
 
 # 2. Créer le squelette minimal (avec Bob en mode Agent — voir § 5)
 #    Critère : le projet démarre avec une commande et un premier échange
@@ -67,13 +66,13 @@ git push
 
 **→ Prévenir l'équipe dès que le push est visible.**
 
-📚 Séquence complète Lead Dev → membres : [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md) § 11.
+📚 Séquence complète Intégrateur → membres : [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md) § 11.
 
 ---
 
 ### En parallèle — tester le risque principal
 
-Pendant que le Lead Dev finalise le squelette, **une personne vérifie la dépendance la plus risquée** pour le MVP. Selon le défi, cela peut être :
+Pendant que l'Intégrateur finalise le squelette, **une personne vérifie la dépendance la plus risquée** pour le MVP. Selon le projet, cela peut être :
 
 - un premier appel à une API externe (clé valide, format de réponse) ;
 - la lecture d'un document représentatif (champs présents, encodage) ;
@@ -85,7 +84,7 @@ Résultat attendu : **accès confirmé, limite identifiée ou solution de secour
 
 ### Point de synchronisation — avant de distribuer les tâches
 
-> - Le squelette démarre sur la machine du Lead Dev **et** sur une seconde machine.
+> - Le squelette démarre sur la machine de l'Intégrateur **et** sur une seconde machine.
 > - Les interfaces entre composants sont comprises par tous les contributeurs concernés.
 > - Chaque tâche a un responsable, un résultat attendu et un critère de validation.
 >
@@ -94,7 +93,7 @@ Résultat attendu : **accès confirmé, limite identifiée ou solution de secour
 
 ---
 
-### Membres — dès que le Lead Dev a pushé
+### Membres — dès que l'Intégrateur a pushé
 
 **Se placer dans le dossier de travail :**
 
@@ -106,26 +105,26 @@ cd ~/Documents/BobIA          # Mac/Linux
 cd "$env:USERPROFILE\Documents\BobIA"   # Windows PowerShell
 ```
 
-**Puis cloner avec l'URL réelle communiquée par le Lead Dev dans le chat d'équipe :**
+**Puis cloner avec l'URL réelle communiquée par l'Intégrateur dans le chat d'équipe :**
 
 ```bash
-git clone https://github.com/equipe/hackathon-2026-equipe.git
-cd hackathon-2026-equipe
+git clone https://github.com/equipe/hackathon-equipe.git
+cd hackathon-equipe
 ```
 
 > Si vous avez déjà cloné le dépôt, ouvrez votre copie existante et récupérez les mises à jour (`git pull`) ; ne le clonez pas une seconde fois.
 
-**Ouvrir ce dossier précis dans Bob : File → Open Folder → `BobIA/hackathon-2026-equipe`**
+**Ouvrir ce dossier précis dans Bob : File → Open Folder → `BobIA/hackathon-equipe`**
 
 ```bash
-# 1. (effectué ci-dessus — vous êtes dans hackathon-2026-equipe/)
+# 1. (effectué ci-dessus — vous êtes dans hackathon-equipe/)
 
-# 2. Ouvrir ce dossier dans Bob (File → Open Folder → BobIA/hackathon-2026-equipe)
+# 2. Ouvrir ce dossier dans Bob (File → Open Folder → BobIA/hackathon-equipe)
 #    → "Do you trust the authors ?" → Yes, I trust the authors
 
 # 3. Vérifier que .bob/ et AGENTS.md sont présents dans l'explorateur
 
-# 4. Vérifier que le projet démarre avec la commande fournie par le Lead Dev
+# 4. Vérifier que le projet démarre avec la commande fournie par l'Intégrateur
 
 # 5. Configurer les variables d'environnement locales si nécessaire
 #    (clé API Tavily, etc. — ne jamais les committer)
@@ -135,7 +134,7 @@ cd hackathon-2026-equipe
 
 ### Suite — tous ensemble
 
-1. Distribuer les tâches par branche : `git checkout -b feat/nom-feature`.
+1. Distribuer les tâches. Mode simple par défaut : commits fréquents sur `main`, `git pull` avant chaque `git push`. Branches/PR (`git checkout -b feat/nom-feature`) = option avancée. 📚 [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md)
 2. Les contributeurs dont la machine n'est pas encore prête peuvent avancer sur la préparation des données, les maquettes et le scénario de démonstration.
 
 ## 5. Usage de Bob
@@ -145,15 +144,15 @@ Utiliser **Plan** pour l'architecture, puis **Agent** pour créer le squelette e
 ### Prompt générique d'architecture
 
 ```
-[Plan] À partir du MVP retenu à l'étape 1 et de la stack maîtrisée par l'équipe,
-propose une architecture minimale pour un hackathon de 30h.
+[Plan] À partir du MVP retenu au Cadrage et de la stack maîtrisée par l'équipe,
+propose une architecture minimale pour un hackathon de 12h max.
 
-Contrainte absolue : sur 4h de setup disponibles (Ven 22h → Sam 2h),
+Contrainte absolue : sur ~1h15 de Setup,
 l'objectif est qu'un premier parcours connecté fonctionne — une action utilisateur
 appelle le backend et produit une réponse structurée, ou un fichier d'exemple
 traverse les principales étapes et produit une sortie minimale.
 Les simulations sont acceptées, mais doivent être explicitement identifiées.
-Les fonctionnalités complètes se codent en étape 3 (Sam 2h → 7h).
+Les fonctionnalités complètes se codent en Production.
 
 Si un arbitrage architectural reste ouvert après le cadrage, présente deux options
 et recommande celle qui permet de réaliser et d'intégrer le MVP dans le délai
@@ -163,9 +162,9 @@ Pour l'architecture : dossiers, flux de données, interfaces entre composants,
 risque technique principal et comment le tester rapidement.
 N'ajoute aucune fonctionnalité hors MVP.
 
-[MVP RETENU — sortie de l'étape 1]
+[MVP RETENU — sortie du Cadrage]
 [STACK MAÎTRISÉE PAR L'ÉQUIPE]
-[RISQUE PRINCIPAL IDENTIFIÉ EN ÉTAPE 1]
+[RISQUE PRINCIPAL IDENTIFIÉ AU CADRAGE]
 ```
 
 ### Prompt générique d'implémentation
@@ -190,7 +189,7 @@ Liste les commandes de validation à exécuter.
 
 **Pour l'architecture proposée :**
 - [ ] Liste des dossiers et fichiers à créer
-- [ ] Distinction claire entre ce qui est dans le squelette et ce qui est reporté en étape 3
+- [ ] Distinction claire entre ce qui est dans le squelette et ce qui est reporté en Production
 - [ ] Parcours connecté minimal décrit (même avec simulations)
 - [ ] Simulations clairement identifiées avec leurs interfaces (entrées / sorties)
 - [ ] Risque technique principal et comment le tester en parallèle du setup
@@ -214,10 +213,10 @@ Liste les commandes de validation à exécuter.
 
 ## 6. Points de vigilance
 
-- Ne pas choisir un framework que personne ne maîtrise. 📚 [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+- Ne pas choisir un framework que personne ne maîtrise.
 - Ne pas placer de clé API dans Git. 📚 [`03_bob_mcp_web.md`](03_bob_mcp_web.md)
 - Ne pas confondre architecture de démonstration et architecture de production.
-- Prévoir un chemin de secours avec des données fictives explicitement marquées lorsque l'accès à une source est indisponible. Vérifier dans la fiche du défi si cette possibilité est autorisée. 📚 [`Défis/`](../Défis/)
+- Prévoir un chemin de secours avec des données fictives explicitement marquées lorsque l'accès à une source est indisponible. Vérifier auprès des organisateurs si c'est autorisé.
 - Un démarrage rapide peut cacher une intégration difficile : retenir l'option la plus simple pour **réaliser et intégrer** le MVP, pas seulement pour démarrer.
 - Esquisser uniquement les écrans nécessaires au parcours retenu ; un seul peut suffire.
 

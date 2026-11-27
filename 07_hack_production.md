@@ -1,21 +1,19 @@
-# Étape 3 — Production nocturne
-> Fiche 07 · Samedi 10 octobre, 2h → 7h
-
-📚 **Programme** : [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf) · **Méthode** : [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+# Production — Réaliser et intégrer le MVP
+> Fiche 07 · Production · ~3h30 en bloc 1 puis ~1h30 en bloc 2
 
 ## 1. Objectif
 
-Réaliser et intégrer la fonction centrale du MVP sur un cas représentatif. À 7h, le parcours principal doit être exécutable sur la version partagée du projet — pas seulement sur les machines individuelles.
+Réaliser et intégrer la fonction centrale du MVP sur un cas représentatif. En fin de Production, le parcours principal doit être exécutable sur la version partagée du projet — pas seulement sur les machines individuelles.
 
-| Échéance | Résultat attendu |
-| -------- | ---------------- |
-| **2h — fin du setup** | Un parcours minimal connecté, éventuellement simulé ; les interfaces sont définies et le principal risque technique a été testé. |
-| **7h — fin de la production** | La fonction centrale du MVP fonctionne sur un cas représentatif ; les composants sont intégrés et les limites connues. |
-| **13h — objectif de gel du code de l'équipe** | Une démonstration reproductible, avec une solution de secours préparée. |
+| Jalon | Résultat attendu |
+| ----- | ---------------- |
+| **Fin du Setup** | Un parcours minimal connecté, éventuellement simulé ; les interfaces sont définies et le principal risque technique a été testé. |
+| **Fin de Production bloc 1 (~3h30)** | La fonction centrale du MVP fonctionne sur un cas représentatif ; les composants sont intégrés et les limites connues. |
+| **Gel du code (début de Finalisation)** | Une démonstration reproductible, avec une solution de secours préparée. |
 
-Cette étape ne repart pas sur la préparation des mocks : le squelette et les premières données ont été posés à l'étape 2. Il s'agit maintenant de coder, d'intégrer et de vérifier.
+Cette étape ne repart pas sur la préparation des mocks : le squelette et les premières données ont été posés pendant le Setup. Il s'agit maintenant de coder, d'intégrer et de vérifier. Le bloc 2 reprend la Production (~1h30) jusqu'au gel du code, avant la Finalisation.
 
-## 2. Livrables attendus à 7h
+## 2. Livrables attendus en fin de Production
 
 - La fonction centrale du MVP fonctionne sur un cas représentatif.
 - Le parcours est exécutable sur la version partagée du projet.
@@ -26,12 +24,12 @@ Cette étape ne repart pas sur la préparation des mocks : le squelette et les p
 
 ## 3. Actions participant, dans l'ordre
 
-1. Reprendre les tâches attribuées à 2h, les interfaces définies et les données préparées.
+1. Reprendre les tâches attribuées au Setup, les interfaces définies et les données préparées.
 2. Implémenter la fonction centrale, en faisant tourner un premier cas de bout en bout avant d'élargir.
-3. Faire un point court toutes les deux heures — voir § 5 pour les questions.
+3. Faire un point court environ toutes les deux heures — voir § 5 pour les questions.
 4. Corriger en priorité les blocages du parcours principal — un bug qui empêche le parcours passe avant toute fonctionnalité secondaire.
-5. Intégrer : les changements terminés passent par la procédure de branche et de PR commune ; après fusion, vérifier le parcours sur la version partagée.
-6. Gérer la fatigue : une personne bloquée depuis longtemps peut passer le relais ou dormir plutôt que dégrader le prototype. 📚 [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+5. Intégrer : les changements terminés passent par la procédure de partage commune (commits fréquents sur main, ou branches/PR en option avancée — 📚 [`02_bob_projet_equipe.md`](02_bob_projet_equipe.md)) ; après intégration, vérifier le parcours sur la version partagée.
+6. Gérer la fatigue : une personne bloquée depuis longtemps peut faire une pause ou passer le relais plutôt que dégrader le prototype.
 
 ## 4. Usage de Bob
 
@@ -63,13 +61,13 @@ Contraintes :
 
 ### Prompt complémentaire — données de test
 
-À utiliser si les données préparées à l'étape 2 ne couvrent pas les cas nécessaires au test de la fonctionnalité.
+À utiliser si les données préparées au Setup ne couvrent pas les cas nécessaires au test de la fonctionnalité.
 
 > **Distinction importante** : des données fictives réellement traitées par la fonction démontrent une capacité d'extraction ou d'analyse. Un résultat préécrit injecté directement dans l'affichage ne démontre que le parcours d'affichage. Choisir le niveau de simulation en fonction de ce que l'on veut prouver.
 
 ```
 [Agent] Le parcours MVP nécessite des données de test supplémentaires.
-Les données préparées à l'étape 2 sont : [DÉCRIRE CE QUI EXISTE]
+Les données préparées au Setup sont : [DÉCRIRE CE QUI EXISTE]
 
 Compléter uniquement les cas manquants pour couvrir :
 1. [CAS MANQUANT 1]
@@ -104,27 +102,27 @@ pas le nombre de fichiers touchés.
 
 ### Gabarit de validation — sortie de l'étape
 
-> La sortie est utilisable pour passer à l'étape 4 si elle satisfait les critères suivants.
+> La sortie est utilisable pour passer à la Finalisation si elle satisfait les critères suivants.
 
 **Pour la fonctionnalité implémentée :**
 - [ ] La fonction centrale fonctionne sur un cas représentatif
-- [ ] Les entrées et sorties respectent les interfaces définies à l'étape 2
-- [ ] Un cas nominal et un cas limite pertinent pour le défi ont été vérifiés
+- [ ] Les entrées et sorties respectent les interfaces définies au Setup
+- [ ] Un cas nominal et un cas limite pertinent pour le projet ont été vérifiés
 - [ ] Les simulations (données ou traitements) sont identifiées explicitement dans le code et visibles pendant la démonstration
 
 **Pour l'intégration :**
-- [ ] Les changements terminés ont été fusionnés via la procédure de branche et de PR commune
-- [ ] Le parcours principal fonctionne sur la version partagée après fusion
+- [ ] Les changements terminés ont été intégrés via la procédure de partage commune (commits fréquents sur main, ou branches/PR en option avancée)
+- [ ] Le parcours principal fonctionne sur la version partagée après intégration
 - [ ] Les résultats du composant principal sont utilisables par le composant suivant dans le parcours
 
-**Ce qui bloque le passage à l'étape 4 :**
+**Ce qui bloque le passage à la Finalisation :**
 - Le parcours principal ne s'exécute pas sur la version partagée
 - Les simulations ne sont pas identifiées — risque de les présenter comme des résultats réels devant le jury
 - Aucun cas limite vérifié — la démo ne montre pas que le projet gère l'incertitude
 
 ## 5. Points de synchronisation
 
-Checkpoint toutes les deux heures environ, sur trois questions :
+Checkpoint environ toutes les deux heures, sur trois questions :
 
 - Qu'est-ce qui fonctionne dans la version commune ?
 - Qu'est-ce qui bloque le parcours ?
@@ -148,6 +146,6 @@ Les décisions sont partagées dans le chat d'équipe, validées collectivement 
 - [ ] Les données ou traitements simulés sont explicitement identifiés et marqués de façon visible dans la démo.
 - [ ] Une version fonctionnelle est conservée et peut être relancée.
 - [ ] Les limites et travaux restants sont classés par priorité.
-- [ ] Les changements sont commités et fusionnés via la procédure commune.
+- [ ] Les changements sont commités et intégrés via la procédure commune.
 
-> Si le parcours principal reste bloqué à 7h, décider d'une réduction de périmètre ou activer la solution de secours définie à l'étape 2 — inscrire le blocage dans une liste ne suffit pas.
+> Si le parcours principal reste bloqué en fin de Production, décider d'une réduction de périmètre ou activer la solution de secours définie au Setup — inscrire le blocage dans une liste ne suffit pas.

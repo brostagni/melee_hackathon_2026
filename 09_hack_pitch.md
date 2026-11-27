@@ -1,15 +1,13 @@
-# Étape 5 — Pitch & démo
-> Fiche 09 · Samedi 10 octobre, 13h → 17h · Time to Pitch à 17h
-
-📚 **Programme officiel** : [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf) · **Méthode de pitch** : [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+# Pitch & démo
+> Fiche 09 · Pitch · ~1h30 (+ marge ~1h30 si besoin)
 
 ## 1. Objectif
 
-Présenter une solution compréhensible, crédible et démontrable devant le jury. Le Time to Pitch commence samedi à 17h ; les quatre heures précédentes servent principalement aux répétitions, au chronométrage et à la préparation des réponses aux questions du jury — pas à recommencer le travail de cadrage. 📚 [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf)
+Présenter une solution compréhensible, crédible et démontrable devant le jury. Le pitch intervient à la fin ; la phase Pitch (~1h30) sert aux répétitions, au chronométrage et aux réponses au jury — pas à recommencer le cadrage.
 
-Le jury évalue notamment l'impact, la faisabilité, la viabilité et le niveau de réalisation du prototype. 📚 [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf)
+Le jury évalue notamment l'impact, la faisabilité, la viabilité et le niveau de réalisation du prototype (à confirmer auprès des organisateurs).
 
-## 2. Livrables attendus à 17h
+## 2. Livrables attendus avant le passage
 
 - Plan de présentation validé.
 - Démo répétée dans les conditions réelles.
@@ -20,7 +18,7 @@ Le jury évalue notamment l'impact, la faisabilité, la viabilité et le niveau 
 
 ## 3. Structure du pitch
 
-La méthode recommande cette progression :
+Progression recommandée :
 
 1. **Problème** : une douleur réelle et un utilisateur.
 2. **Solution** : une phrase sans jargon.
@@ -28,14 +26,14 @@ La méthode recommande cette progression :
 4. **Impact** : quel bénéfice concret pour l'utilisateur ; ce qui a été observé et ce qui reste à mesurer.
 5. **Viabilité** : quelles conditions permettraient un usage réel (accès aux données, coûts, intégration, responsable métier).
 6. **Reprise** : comment relancer le prototype et poursuivre le travail après le hackathon.
-7. **Équipe** : rôles et complémentarité. 📚 [`methodologie_hackathon_ia_for_impact.md`](../Méthodologie/methodologie_hackathon_ia_for_impact.md)
+7. **Équipe** : rôles et complémentarité.
 
 > Impact, viabilité et reprise répondent à des questions distinctes. Quelques phrases suffisent pour chacune ; il n'est pas nécessaire d'inventer un modèle économique ni un gain chiffré.
 
 ### Actions, dans l'ordre
 
-1. Reprendre l'histoire utilisateur choisie au cadrage — ne pas en inventer une nouvelle.
-2. Mettre à jour le script avec les résultats réellement obtenus depuis le cadrage.
+1. Reprendre l'histoire utilisateur choisie au Cadrage — ne pas en inventer une nouvelle.
+2. Mettre à jour le script avec les résultats réellement obtenus depuis le Cadrage.
 3. Limiter les slides à une idée par slide.
 4. Écrire les phrases de transition et répartir les rôles.
 5. Répéter au moins trois fois avec le même appareil et les mêmes données, en remettant le scénario à son état initial entre deux passages.
@@ -54,15 +52,15 @@ Utiliser **Ask** pour challenger le message, puis **Agent** pour rédiger ou mod
 propose un script oral structuré en : problème, solution, démo (3 étapes métier principales),
 impact, viabilité, reprise, équipe.
 
-Contrainte : 4h de préparation disponibles (Sam 13h → 17h), pitch à 17h.
+Contrainte : ~1h30 de préparation disponibles avant le passage.
 Durée maximale de la présentation complète (parole + manipulations + transitions) :
 [DURÉE COMMUNIQUÉE PAR L'ORGANISATION].
 Reste factuel : sépare les résultats démontrés, les hypothèses et ce qui reste à faire.
 N'invente aucun chiffre. Ne présente comme réalisée aucune fonctionnalité non vérifiée ;
 annonce explicitement les perspectives comme des travaux futurs.
 
-[MVP RETENU — sortie de l'étape 1]
-[SCÉNARIO DE DÉMO — parcours minimum validé en étape 4]
+[MVP RETENU — sortie du Cadrage]
+[SCÉNARIO DE DÉMO — parcours minimum validé en Finalisation]
 [PREUVES DISPONIBLES — ce qui fonctionne réellement : tests, observations, sources, échanges sponsor]
 [COMMIT DE RÉFÉRENCE — version de démo validée identifiée par son commit]
 ```
@@ -126,7 +124,7 @@ et preuves disponibles : tests, observations, sources et échanges avec le spons
 - Absence de répétition de la bascule vers le plan de secours
 - Réponses aux questions jury qui inventent des chiffres ou des certitudes
 
-> **Note** : la sortie réelle de Bob dépend de votre MVP et de votre scénario. Vérifiez que le script correspond à ce que vous pouvez réellement montrer, et que la version de référence est bien le commit validé en étape 4 — pas simplement ce qui est présent dans le dépôt.
+> **Note** : la sortie réelle de Bob dépend de votre MVP et de votre scénario. Vérifiez que le script correspond à ce que vous pouvez réellement montrer, et que la version de référence est bien le commit validé en Finalisation — pas simplement ce qui est présent dans le dépôt.
 
 ## 5. Points de vigilance
 
@@ -134,13 +132,13 @@ et preuves disponibles : tests, observations, sources et échanges avec le spons
 - Ne pas noyer la démo dans l'architecture : le jury doit comprendre le bénéfice et voir le prototype fonctionner.
 - Répondre aux limites sans les cacher ; elles renforcent la crédibilité si le périmètre est maîtrisé.
 - Éviter toute séance de dépannage en direct devant le jury ; basculer vers le secours selon le critère défini.
-- Vérifier la durée et les consignes exactes de passage auprès de l'organisation : le document officiel fixe l'horaire du Time to Pitch, mais ne précise pas ici une durée individuelle de présentation. 📚 [`Hackathon IA for Impact _ 30h de challenge IA.pdf`](../Organisation/Hackathon%20IA%20for%20Impact%20_%2030h%20de%20challenge%20IA.pdf)
+- Vérifier la durée et les consignes de passage auprès des organisateurs.
 
 ## 6. Checklist de sortie
 
 - [ ] Problème, utilisateur et impact sont compris en moins d'une minute.
 - [ ] Le MVP est formulé sans jargon.
-- [ ] La démo suit l'histoire utilisateur choisie au cadrage.
+- [ ] La démo suit l'histoire utilisateur choisie au Cadrage.
 - [ ] Les sources, limites et hypothèses sont explicables.
 - [ ] Les perspectives sont annoncées comme travaux futurs, pas comme réalisations.
 - [ ] La présentation complète respecte la durée maximale avec une marge pour les imprévus.
